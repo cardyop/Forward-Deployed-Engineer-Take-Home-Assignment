@@ -1,0 +1,106 @@
+{
+ "duplicate_events": [
+  "EVT-0002",
+  "EVT-0023",
+  "EVT-0048",
+  "EVT-0097",
+  "EVT-0132",
+  "EVT-0180"
+ ],
+ "out_of_order_orders": [
+  "SO-1002",
+  "SO-1010",
+  "SO-1020",
+  "SO-1032",
+  "SO-1045"
+ ],
+ "orphan_event_orders": [
+  "SO-9001",
+  "SO-9002",
+  "SO-9003"
+ ],
+ "orphan_invoice_orders": [
+  "SO-9101",
+  "SO-9102"
+ ],
+ "duplicate_order_rows": [
+  "SO-1004",
+  "SO-1017",
+  "SO-1030",
+  "SO-1044"
+ ],
+ "missing_carrier": [
+  "SO-1008",
+  "SO-1023",
+  "SO-1039",
+  "SO-1051"
+ ],
+ "repeated_invoice_rows": [
+  "SO-1022",
+  "SO-1041"
+ ],
+ "unreadable_orders": [
+  "SO-1061",
+  "SO-1062",
+  ""
+ ],
+ "unreadable_events": [
+  "EVT-0229",
+  "EVT-0230",
+  "EVT-0231"
+ ],
+ "cut_off_webhooks": 1,
+ "unreadable_invoices": [
+  "INV-5061",
+  "INV-5062",
+  "INV-5063"
+ ],
+ "late_delivered": [
+  "SO-1005",
+  "SO-1012",
+  "SO-1018",
+  "SO-1024",
+  "SO-1031",
+  "SO-1037",
+  "SO-1043",
+  "SO-1049"
+ ],
+ "overdue_undelivered": [
+  "SO-1015",
+  "SO-1028",
+  "SO-1040",
+  "SO-1052",
+  "SO-1055"
+ ],
+ "stalled": [
+  "SO-1015",
+  "SO-1028",
+  "SO-1040",
+  "SO-1058"
+ ],
+ "overcharged": [
+  "SO-1003",
+  "SO-1007",
+  "SO-1019",
+  "SO-1026",
+  "SO-1034",
+  "SO-1048"
+ ],
+ "within_tolerance": [
+  "SO-1011",
+  "SO-1029"
+ ],
+ "billed_cancelled": [
+  "SO-1009",
+  "SO-1033",
+  "SO-1046"
+ ],
+ "duplicate_invoice": [
+  "SO-1014",
+  "SO-1036"
+ ],
+ "contradictory_status": [
+  "SO-1021",
+  "SO-1046"
+ ]
+}
