@@ -137,8 +137,9 @@ def find_exceptions(db, ref):
     known = {row[0] for row in orders}
     for order_id in sorted(set(events) - known):
         steps = events[order_id]
+        bill = "Its bill is listed separately." if order_id in charges or order_id in claims else "No bill seen."
         add("NO_ORDER", order_id, next((c for *_, c in steps if c), None), None, 0,
-            f"{len(steps)} tracking update(s), last {steps[-1][0]} at {steps[-1][1]}, but no such order. No bill seen.")
+            f"{len(steps)} tracking update(s), last {steps[-1][0]} at {steps[-1][1]}, but no such order. {bill}")
     for rows, what in ((charges, "carrier charge"), (claims, "refund claim")):
         for order_id in sorted(set(rows) - known):
             for invoice_id, cents, carrier in rows[order_id]:

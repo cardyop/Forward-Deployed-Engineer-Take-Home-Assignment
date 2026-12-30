@@ -74,7 +74,7 @@ def parse_text(value):
 
 
 def parse_optional(value):
-    return None if value in (None, "") else parse_text(value)
+    return None if value is None or isinstance(value, str) and not value.strip() else parse_text(value)
 
 
 def parse_id(value):
