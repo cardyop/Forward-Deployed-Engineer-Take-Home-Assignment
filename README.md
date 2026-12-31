@@ -11,6 +11,7 @@ Needs Python 3.11 or newer, with nothing to install.
 python3 ingest.py        # load the three feeds, hold back unreadable records
 python3 reconcile.py     # match them, raise and price the problems
 python3 diagnose.py      # write the root causes and two emails, check every figure
+python3 drafts.py        # optional: an LLM drafts emails for every problem (needs Claude Code)
 python3 dashboard.py     # build the dashboard page, docs/index.html
 python3 -m unittest discover tests
 ```
