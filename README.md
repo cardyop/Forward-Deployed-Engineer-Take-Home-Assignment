@@ -5,6 +5,7 @@ Connect three broken systems, show a logistics company where its money is going,
 
 ## What to read
 
+- [Customer handover for the VP of Operations](CUSTOMER_HANDOVER.md)
 - [Root causes of the top 3 problems](reports/diagnosis.md)
 - [Carrier dispute email](reports/email_carrier_dispute.md) and [customer update email](reports/email_customer_update.md)
 - On the dashboard: add your own Excel or CSV files, simulate a dirty feed, fix and replay a quarantined record, and approve,
